@@ -6,9 +6,9 @@
 **Network Engineer Intern @ [AECC](https://www.aecc.com/)** · Little Rock, AR - Finished Oct 2026  
 Associate degree in Information Technology, cybersecurity focus · Highest Honors (4.0)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Hanbit_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hanbit-eric-lee-822a24346)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Hanbit_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee-822a24346/)
 [![GitHub](https://img.shields.io/badge/GitHub-21bitt-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/21bitt)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_2%25_Global-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](PASTE_TRYHACKME_PROFILE_URL)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_2%25_Global-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-E21E26?style=for-the-badge)](https://www.comptia.org/certifications/security)
 [![A+](https://img.shields.io/badge/CompTIA-A%2B-E21E26?style=for-the-badge)](https://www.comptia.org/certifications/a)
 
@@ -94,6 +94,6 @@ I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate de
 
 Always happy to talk **SOC**, **DPRK intel**, **LoRa mesh**, or **DCG 501**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hanbit--eric--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hanbit--eric--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee-822a24346/)
 
 </div>
