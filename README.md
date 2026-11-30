@@ -93,6 +93,6 @@ I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate de
 
 Always happy to talk **SOC**, **DPRK intel**, **LoRa mesh**, or **DCG 501**.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hanbit--eric--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hanbit-eric-lee-822a24346)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hanbit--eric--lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee-822a24346/)
 
 </div>
