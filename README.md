@@ -3,7 +3,7 @@
 # Eric Hanbit Lee
 ### `21bitt` · first line of defense
 
-**Network Engineer Intern @ [AECC](https://www.aecc.com/)** · Little Rock, AR  
+**Network Engineer Intern @ [AECC](https://www.aecc.com/)** · Little Rock, AR - Finished Oct 2026  
 Associate degree in Information Technology, cybersecurity focus · Highest Honors (4.0)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Hanbit_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hanbit-eric-lee-822a24346)
