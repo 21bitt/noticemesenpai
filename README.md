@@ -20,7 +20,7 @@ Associate degree in Information Technology, cybersecurity focus · Highest Honor
 
 I used to keep technology at arm's length and my digital footprint as small as possible. Then I decided to meet it in the middle — by learning how to **defend** it.
 
-I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate degree in Information Technology**, cybersecurity focus, **Highest Honors (4.0 GPA)**. I'm a **Network Engineer Intern** at [Arkansas Electric Cooperative Corporation](https://www.aecc.com/) (AECC), and I'm still pointed at a SOC seat: triage the alert, chase the actor, write it up. Point of contact for **DEF CON Group 501**. Bilingual in Korean and English.
+I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate degree in Information Technology**, cybersecurity focus, **Highest Honors (4.0 GPA)**. I have recently finished **Network Engineer Intern** at [Arkansas Electric Cooperative Corporation](https://www.aecc.com/) (AECC), and I'm aiming for a SOC seat: triage the alert, chase the actor, write it up. Point of contact for **DEF CON Group 501**. Bilingual in Korean and English.
 
 ---
 
