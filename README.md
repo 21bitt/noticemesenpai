@@ -76,7 +76,7 @@ I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate de
 ## Range time
 
 - **TryHackMe** — ranked **top 2% globally**
-- **LetsDefend** — **40+** SIEM investigation simulations completed ([write-ups](https://github.com/21bitt/SIEM_SIM_REPORTS))
+- **LetsDefend** — **40+** SIEM investigation simulations completed ([write-ups](https://github.com/21bitt?tab=projects))
 
 ## Selected work
 
